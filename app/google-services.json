@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1038697371363",
+    "project_id": "splitsmart-f5801",
+    "storage_bucket": "splitsmart-f5801.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1038697371363:android:fca18a13cd72716f37d7d6",
+        "android_client_info": {
+          "package_name": "com.example.splitsmart"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDTaXoH6JkKrkvGeg-8RBb4ys1TiYxL3zI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
